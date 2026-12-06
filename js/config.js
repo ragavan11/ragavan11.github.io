@@ -7,7 +7,7 @@ window.PORTFOLIO_CONFIG = {
     mis: "https://github.com/ragavan11/excel-mis-reporting-pack",
     bva: "https://github.com/ragavan11/budget-vs-actual-powerbi",
     olist: null,       // e.g. "https://github.com/ragavan11/olist-sales-delivery-analysis"
-    insightflow: null  // e.g. "https://github.com/ragavan11/insightflow"
+    insightflow: "https://github.com/ragavan11/AI-Powered-E-Commerce-Analytics-Platform"
   },
 
   // Words cycled in the hero after "Data Analyst /"
