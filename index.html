@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ragavan K — Data Analyst | MIS Reporting | Power BI</title>
+  <meta name="description" content="Ragavan K — Data Analyst portfolio. Automated MIS reporting, Power BI Budget vs Actual dashboards, SQL and Python analysis. Open to roles in Chennai, Bengaluru and Hyderabad." />
+  <meta name="author" content="Ragavan K" />
+  <meta name="theme-color" content="#05060f" />
+  <meta property="og:title" content="Ragavan K — Data Analyst Portfolio" />
+  <meta property="og:description" content="I turn messy business data into reports managers actually use. MIS reporting · Power BI · SQL · Excel · Python." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/bva/02_executive_summary.jpg" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <!-- Loader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__bars"><span></span><span></span><span></span><span></span><span></span></div>
+    <p class="loader__text">Loading data…</p>
+  </div>
+
+  <!-- 3D background -->
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="bg-fallback" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <a href="#home" class="nav__logo" aria-label="Ragavan K — home">
+      <span class="nav__logo-mark">RK</span><span class="nav__logo-text">Ragavan K</span>
+    </a>
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span>
+    </button>
+    <nav class="nav__menu" id="navMenu" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact">Contact</a>
+      <a href="assets/docs/Ragavan_K_Resume.pdf" class="btn btn--ghost btn--small" target="_blank" rel="noopener">Resume</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero__content">
+        <p class="eyebrow"><span class="dot"></span> Open to roles in Chennai · Bengaluru · Hyderabad</p>
+        <h1 class="hero__title">
+          <span class="hero__hi">Hi, I'm</span>
+          <span class="hero__name">Ragavan K</span>
+        </h1>
+        <p class="hero__role">
+          <span class="hero__role-static">Data Analyst</span>
+          <span class="hero__role-sep">/</span>
+          <span class="hero__role-typed" id="typed" aria-live="polite">MIS Reporting</span><span class="caret" aria-hidden="true"></span>
+        </p>
+        <p class="hero__tagline">I turn messy business data into reports managers actually use — automated MIS packs, Power BI dashboards and SQL analysis that answer <em>“where are we, and why?”</em></p>
+        <div class="hero__cta">
+          <a href="#projects" class="btn btn--primary">View my work</a>
+          <a href="assets/docs/Ragavan_K_Resume.pdf" class="btn btn--ghost" target="_blank" rel="noopener">Download resume</a>
+        </div>
+        <ul class="hero__social" aria-label="Profiles">
+          <li><a href="https://www.linkedin.com/in/k-ragavan/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/ragavan11" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="mailto:ragavank606@gmail.com">Email</a></li>
+        </ul>
+      </div>
+      <a href="#impact" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- IMPACT -->
+    <section class="section impact" id="impact" aria-label="Impact in numbers">
+      <div class="impact__grid">
+        <article class="stat glass reveal">
+          <p class="stat__value"><span data-count="15">0</span>%</p>
+          <p class="stat__label">lift in campaign conversion rates, informed by my channel analysis</p>
+          <p class="stat__source">Internship · HIG AI Automation</p>
+        </article>
+        <article class="stat glass reveal">
+          <p class="stat__value"><span data-count="35">0</span>% → <span data-count="12.6" data-decimals="1">0</span>%</p>
+          <p class="stat__label">forecast error (MAPE) after I found and fixed a partial-month data bug</p>
+          <p class="stat__source">Project · InsightFlow</p>
+        </article>
+        <article class="stat glass reveal">
+          <p class="stat__value"><span data-count="53508" data-format="grouped">0</span></p>
+          <p class="stat__label">invoice lines cleaned, de-duplicated and reconciled in one click</p>
+          <p class="stat__source">Project · Automated MIS Pack</p>
+        </article>
+        <article class="stat glass reveal">
+          <p class="stat__value"><span data-count="300">0</span>/300</p>
+          <p class="stat__label">Power BI figures matched against an independent SQL check</p>
+          <p class="stat__source">Project · Budget vs Actual</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="section__head reveal">
+        <p class="section__kicker">01 — About</p>
+        <h2 class="section__title">Numbers are only useful<br />when someone can act on them.</h2>
+      </div>
+      <div class="about__grid">
+        <div class="about__text glass reveal">
+          <p>I'm a <strong>Data Analyst</strong> with a B.E. in Computer Science (2025) and a 6-month analytics internship. I work across the full reporting chain: pulling and cleaning data in <strong>SQL and Python</strong>, checking it until the totals reconcile, and presenting it in <strong>Excel and Power BI</strong> so a manager can see at a glance what changed and why.</p>
+          <p>At my internship I analysed CTR, conversion and engagement across 5+ marketing channels — the insights informed a 15% lift in campaign conversion rates — and built weekly Excel dashboards tracking 10+ KPIs.</p>
+          <p>I care about data you can trust. In one project, a forecast looked bad because of a partial-month data bug; fixing the data, not the model, cut the error from 35% to 12.6%.</p>
+        </div>
+        <ul class="about__facts reveal">
+          <li class="fact glass"><span class="fact__k">Focus</span><span class="fact__v">Data Analyst · MIS · Power BI</span></li>
+          <li class="fact glass"><span class="fact__k">Education</span><span class="fact__v">B.E. CSE, Anna University · CGPA 7.75</span></li>
+          <li class="fact glass"><span class="fact__k">Experience</span><span class="fact__v">Data Analysis Intern, 6 months</span></li>
+          <li class="fact glass"><span class="fact__k">Based in</span><span class="fact__v">Tirunelveli, Tamil Nadu</span></li>
+          <li class="fact glass"><span class="fact__k">Relocate</span><span class="fact__v">Chennai · Bengaluru · Hyderabad</span></li>
+          <li class="fact glass"><span class="fact__k">Availability</span><span class="fact__v">Can join immediately</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section projects" id="projects">
+      <div class="section__head reveal">
+        <p class="section__kicker">02 — Featured projects</p>
+        <h2 class="section__title">Reports that build themselves,<br />and dashboards that explain the gap.</h2>
+      </div>
+
+      <!-- Featured 1 -->
+      <article class="feature glass reveal" id="project-mis">
+        <div class="feature__media tilt" data-gallery="mis">
+          <img src="assets/img/mis/01_dashboard_top.jpg" alt="MIS dashboard for December 2024 with KPI cards, region tables and top and bottom stores" loading="lazy" width="1213" height="785" />
+          <button class="feature__zoom" type="button" data-open-gallery="mis" aria-label="Open screenshots of the MIS pack">View 5 screenshots</button>
+        </div>
+        <div class="feature__body">
+          <p class="feature__num">Project 01 · MIS Reporting</p>
+          <h3 class="feature__title">Automated MIS Reporting Pack</h3>
+          <p class="feature__sub">Spreadsheet MIS report + Python refresh · Iowa spirits distribution</p>
+          <p class="feature__problem"><strong>The problem:</strong> four regional branches send monthly sales as CSV files, each in a different layout. Copying, cleaning and checking them by hand takes hours, and mistakes slip into the report.</p>
+          <p class="feature__solution"><strong>What I built:</strong> one double-click refresh that cleans and combines every branch file, removes duplicates, maps stores to regions, reconciles totals against the source and updates a one-page management dashboard with daily, weekly and monthly views.</p>
+          <ul class="feature__results">
+            <li><b>49</b> files read, <b>53,508</b> rows loaded — matching the source exactly</li>
+            <li><b>886</b> duplicate lines removed, including a whole file sent twice</li>
+            <li>Sales reconciled <b>to the cent</b> for all 12 months; a PASS/FAIL control stops a bad report going out</li>
+            <li>Alerts for stores below 90% of target, &gt;20% month-on-month drops and unmapped store codes</li>
+          </ul>
+          <ul class="tags" aria-label="Tools used">
+            <li>XLOOKUP</li><li>INDEX-MATCH</li><li>SUMIFS / COUNTIFS</li><li>FILTER</li><li>Pivot tables</li><li>Conditional formatting</li><li>Python</li><li>WPS / Excel</li>
+          </ul>
+          <p class="feature__note">Data: real “Iowa Liquor Sales 2024” (Iowa Dept. of Revenue, CC BY 4.0). Branch file split, messiness and targets are simulated to test the refresh.</p>
+          <div class="feature__links">
+            <a class="btn btn--primary btn--small" href="assets/docs/MIS_Report_2024-12.pdf" target="_blank" rel="noopener">Sample report (PDF)</a>
+            <a class="btn btn--ghost btn--small" data-repo="mis" href="#" target="_blank" rel="noopener" hidden>Code on GitHub</a>
+            <button class="btn btn--ghost btn--small" type="button" data-open-gallery="mis">Screenshots</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Featured 2 -->
+      <article class="feature feature--reverse glass reveal" id="project-bva">
+        <div class="feature__media tilt" data-gallery="bva">
+          <img src="assets/img/bva/02_executive_summary.jpg" alt="Power BI executive summary with actual vs budget KPI cards and a monthly combo chart" loading="lazy" width="1456" height="815" />
+          <button class="feature__zoom" type="button" data-open-gallery="bva" aria-label="Open screenshots of the Budget vs Actual dashboard">View 7 screenshots</button>
+        </div>
+        <div class="feature__body">
+          <p class="feature__num">Project 02 · Finance MIS · Power BI</p>
+          <h3 class="feature__title">Budget vs Actual Dashboard</h3>
+          <p class="feature__sub">Power BI · star schema · DAX · row-level security</p>
+          <p class="feature__problem"><strong>The question:</strong> after month-end close, are we ahead of or behind budget — and which region, country and product category caused the gap? Did we plan too high, or did sales really fall?</p>
+          <p class="feature__solution"><strong>What I built:</strong> a 6-page Power BI report on a star schema with two fact tables at different grains, fiscal-year (Apr–Mar) time intelligence in DAX, drill-down from region to product, and row-level security so each regional manager sees only their own region.</p>
+          <ul class="feature__results">
+            <li>FY 2025-26 to date is <b>7.3% below budget</b>; the gap is concentrated in <b>Online (−20.5%)</b></li>
+            <li>Three Online categories explain <b>$2.5M of the $3.0M</b> shortfall</li>
+            <li>Budget correctly left blank below its grain — no fake product-level variances</li>
+            <li>Verified: <b>300/300</b> values match SQL, <b>9/9</b> behaviour tests, <b>4/4</b> security roles pass</li>
+          </ul>
+          <ul class="tags" aria-label="Tools used">
+            <li>Power BI</li><li>DAX</li><li>Time intelligence</li><li>Star schema</li><li>Row-level security</li><li>Power Query (M)</li><li>SQL</li><li>Python</li>
+          </ul>
+          <p class="feature__note">Data: SQLBI Contoso V2 sample (synthetic, MIT licence). The budget was constructed from prior-year actuals with a documented rule.</p>
+          <div class="feature__links">
+            <a class="btn btn--primary btn--small" href="assets/docs/BudgetVsActual_Dashboard.pdf" target="_blank" rel="noopener">Dashboard (PDF, 6 pages)</a>
+            <a class="btn btn--ghost btn--small" data-repo="bva" href="#" target="_blank" rel="noopener" hidden>Code on GitHub</a>
+            <button class="btn btn--ghost btn--small" type="button" data-open-gallery="bva">Screenshots</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- More projects -->
+      <h3 class="subhead reveal">More projects</h3>
+      <div class="cards">
+        <article class="card glass tilt reveal">
+          <p class="card__meta">2026 · SQL · Power BI</p>
+          <h4 class="card__title">Olist E-Commerce Sales &amp; Delivery Analysis</h4>
+          <p class="card__text">Joined 7 tables (99K orders, 113K order lines) in SQL and fixed double counting; 10 queries with CTEs and window functions for revenue, AOV, delivery and repeat-purchase KPIs.</p>
+          <p class="card__insight">Late deliveries (7% of orders) drop average reviews from <b>4.3 to 2.3 stars</b>; 97% of customers buy only once; the top 10% of sellers earn 67% of revenue.</p>
+          <ul class="tags tags--small"><li>SQLite</li><li>CTEs</li><li>Window functions</li><li>Power BI</li></ul>
+          <a class="card__link" data-repo="olist" href="#" target="_blank" rel="noopener" hidden>View on GitHub →</a>
+        </article>
+        <article class="card glass tilt reveal">
+          <p class="card__meta">2026 · SQL · Python · ML</p>
+          <h4 class="card__title">InsightFlow — Customer &amp; Revenue Analytics</h4>
+          <p class="card__text">4-table SQL schema over 10,800+ synthetic orders; Python pipeline for cleaning, EDA and RFM + KMeans customer segmentation; Random Forest churn model.</p>
+          <p class="card__insight">Churn model: <b>73% recall, 0.74 ROC-AUC</b> on a time-based split. Fixing a data bug cut forecast MAPE from <b>35% to 12.6%</b>.</p>
+          <ul class="tags tags--small"><li>SQL</li><li>Pandas</li><li>scikit-learn</li><li>Flask</li></ul>
+          <a class="card__link" data-repo="insightflow" href="#" target="_blank" rel="noopener" hidden>View on GitHub →</a>
+        </article>
+        <article class="card glass tilt reveal">
+          <p class="card__meta">2026 · GenAI · RAG</p>
+          <h4 class="card__title">AI Travel Planner</h4>
+          <p class="card__text">A retrieval-augmented itinerary generator over a knowledge base of 10 destinations (160 FAISS-indexed chunks) with day-wise cost breakdowns.</p>
+          <ul class="tags tags--small"><li>Python</li><li>Streamlit</li><li>FAISS</li><li>LLM APIs</li></ul>
+          <a class="card__link" href="https://github.com/ragavan11/AI_Travel_Planner" target="_blank" rel="noopener">View on GitHub →</a>
+        </article>
+        <article class="card glass tilt reveal">
+          <p class="card__meta">2025 · GenAI · NLP</p>
+          <h4 class="card__title">AI Interactive Chatbot</h4>
+          <p class="card__text">A conversational agent using LLM APIs that keeps multi-turn context, with sentiment analysis and intent classification to route each message.</p>
+          <ul class="tags tags--small"><li>Python</li><li>LLM APIs</li><li>NLP</li></ul>
+          <a class="card__link" href="https://github.com/ragavan11/Friendly_AI_Chatbot" target="_blank" rel="noopener">View on GitHub →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills" id="skills">
+      <div class="section__head reveal">
+        <p class="section__kicker">03 — Skills</p>
+        <h2 class="section__title">The toolkit behind the reports.</h2>
+      </div>
+      <div class="skills__grid">
+        <div class="sphere-wrap reveal">
+          <div class="sphere" id="sphere" aria-hidden="true"></div>
+          <p class="sphere__hint">Drag to spin</p>
+        </div>
+        <div class="skills__groups">
+          <div class="skill-group glass reveal">
+            <h3>MIS &amp; Reporting</h3>
+            <ul class="tags"><li>Microsoft Excel</li><li>XLOOKUP / INDEX-MATCH</li><li>SUMIFS / COUNTIFS</li><li>Pivot tables &amp; slicers</li><li>Conditional formatting</li><li>KPI dashboards</li><li>Reconciliation checks</li><li>WPS Spreadsheets</li></ul>
+          </div>
+          <div class="skill-group glass reveal">
+            <h3>BI &amp; Visualisation</h3>
+            <ul class="tags"><li>Power BI</li><li>DAX</li><li>Power Query (M)</li><li>Star schema modelling</li><li>Row-level security</li><li>Tableau</li><li>Google Analytics</li><li>Matplotlib / Seaborn</li></ul>
+          </div>
+          <div class="skill-group glass reveal">
+            <h3>Data &amp; Analysis</h3>
+            <ul class="tags"><li>SQL (MySQL, SQLite)</li><li>CTEs &amp; window functions</li><li>Python (Pandas, NumPy)</li><li>Data cleaning &amp; validation</li><li>EDA</li><li>Descriptive statistics</li><li>RFM segmentation</li><li>Time-series forecasting</li></ul>
+          </div>
+          <div class="skill-group glass reveal">
+            <h3>ML, GenAI &amp; Tools</h3>
+            <ul class="tags"><li>scikit-learn</li><li>Random Forest · KMeans</li><li>Model evaluation</li><li>RAG (FAISS)</li><li>LLM APIs</li><li>Streamlit · Flask</li><li>Git</li><li>Jupyter</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="section journey" id="journey">
+      <div class="section__head reveal">
+        <p class="section__kicker">04 — Journey</p>
+        <h2 class="section__title">Experience &amp; education.</h2>
+      </div>
+      <ol class="timeline">
+        <li class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card glass">
+            <p class="timeline__date">Feb 2026 – Jul 2026</p>
+            <h3>Data Science &amp; GenAI Professional Certification</h3>
+            <p class="timeline__org">IBM &amp; SLA Institute, Chennai</p>
+            <p>Hands-on training in Python, SQL, data analysis, machine learning, Power BI, NLP and generative AI.</p>
+          </div>
+        </li>
+        <li class="timeline__item reveal">
+          <div class="timeline__dot timeline__dot--work"></div>
+          <div class="timeline__card glass">
+            <p class="timeline__date">Aug 2025 – Jan 2026 · 6 months</p>
+            <h3>Data Analysis Intern</h3>
+            <p class="timeline__org">HIG AI Automation LLP, Tirunelveli</p>
+            <ul>
+              <li>Analysed CTR, conversion rate and engagement across 5+ marketing channels in Excel and Google Analytics; the insights informed a <b>15% lift in campaign conversion rates</b>.</li>
+              <li>Built and maintained weekly Excel dashboards and reports tracking <b>10+ KPIs</b>, using descriptive statistics and data visualisation to surface trends and support decisions.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card glass">
+            <p class="timeline__date">2022 – 2025</p>
+            <h3>B.E. Computer Science &amp; Engineering</h3>
+            <p class="timeline__org">Anna University Regional Campus, Coimbatore · CGPA 7.75 / 10</p>
+          </div>
+        </li>
+        <li class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card glass">
+            <p class="timeline__date">2019 – 2022</p>
+            <h3>Diploma in Computer Science &amp; Engineering</h3>
+            <p class="timeline__org">M.S.P. Velayutha Nadar Lakshmi Thaiammal Polytechnic College · 90%</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="contact__box glass reveal">
+        <p class="section__kicker">05 — Contact</p>
+        <h2 class="contact__title">Need someone who makes<br />the numbers add up?</h2>
+        <p class="contact__text">I'm looking for Data Analyst, MIS Analyst and Power BI roles, and I can join immediately. The quickest way to reach me is email.</p>
+        <div class="contact__actions">
+          <a class="btn btn--primary" href="mailto:ragavank606@gmail.com">ragavank606@gmail.com</a>
+          <button class="btn btn--ghost" type="button" id="copyEmail" data-email="ragavank606@gmail.com">Copy email</button>
+        </div>
+        <ul class="contact__links">
+          <li><a href="https://www.linkedin.com/in/k-ragavan/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li><a href="https://github.com/ragavan11" target="_blank" rel="noopener">GitHub ↗</a></li>
+          <li><a href="assets/docs/Ragavan_K_Resume.pdf" target="_blank" rel="noopener">Resume (PDF) ↗</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year">2026</span> Ragavan K · Built with HTML, CSS &amp; Three.js</p>
+    <a href="#home" class="footer__top">Back to top ↑</a>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project screenshots" hidden>
+    <button class="lightbox__close" type="button" aria-label="Close">×</button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Previous screenshot">‹</button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" alt="" />
+      <figcaption class="lightbox__caption"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Next screenshot">›</button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+  <script type="module" src="js/scene.js"></script>
+</body>
+</html>
