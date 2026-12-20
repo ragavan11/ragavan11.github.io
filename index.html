@@ -114,7 +114,7 @@
         <div class="about__text glass reveal">
           <p>I'm a <strong>Data Analyst</strong> with a B.E. in Computer Science (2025) and a 6-month analytics internship. I work across the full reporting chain: pulling and cleaning data in <strong>SQL and Python</strong>, checking it until the totals reconcile, and presenting it in <strong>Excel and Power BI</strong> so a manager can see at a glance what changed and why.</p>
           <p>At my internship I analysed CTR, conversion and engagement across 5+ marketing channels — the insights informed a 15% lift in campaign conversion rates — and built weekly Excel dashboards tracking 10+ KPIs.</p>
-          <p>I care about data you can trust. In one project, a forecast looked bad because of a partial-month data bug; fixing the data, not the model, cut the error from 35% to 12.6%.</p>
+          <p>I check the data behind unexpected results. In one forecast, I caught a partial month that looked like a sudden fall in sales. Correcting that input reduced the forecast error from 35% to 12.6%.</p>
         </div>
         <ul class="about__facts reveal">
           <li class="fact glass"><span class="fact__k">Focus</span><span class="fact__v">Data Analyst · MIS · Power BI</span></li>
@@ -158,7 +158,7 @@
           <p class="feature__note">Data: real “Iowa Liquor Sales 2024” (Iowa Dept. of Revenue, CC BY 4.0). Branch file split, messiness and targets are simulated to test the refresh.</p>
           <div class="feature__links">
             <a class="btn btn--primary btn--small" href="assets/docs/MIS_Report_2024-12.pdf" target="_blank" rel="noopener">Sample report (PDF)</a>
-            <a class="btn btn--ghost btn--small" data-repo="mis" href="#" target="_blank" rel="noopener" hidden>Code on GitHub</a>
+            <a class="btn btn--ghost btn--small" data-repo="mis" target="_blank" rel="noopener" hidden>Code on GitHub</a>
             <button class="btn btn--ghost btn--small" type="button" data-open-gallery="mis">Screenshots</button>
           </div>
         </div>
@@ -188,7 +188,7 @@
           <p class="feature__note">Data: SQLBI Contoso V2 sample (synthetic, MIT licence). The budget was constructed from prior-year actuals with a documented rule.</p>
           <div class="feature__links">
             <a class="btn btn--primary btn--small" href="assets/docs/BudgetVsActual_Dashboard.pdf" target="_blank" rel="noopener">Dashboard (PDF, 6 pages)</a>
-            <a class="btn btn--ghost btn--small" data-repo="bva" href="#" target="_blank" rel="noopener" hidden>Code on GitHub</a>
+            <a class="btn btn--ghost btn--small" data-repo="bva" target="_blank" rel="noopener" hidden>Code on GitHub</a>
             <button class="btn btn--ghost btn--small" type="button" data-open-gallery="bva">Screenshots</button>
           </div>
         </div>
@@ -200,32 +200,40 @@
         <article class="card glass tilt reveal">
           <p class="card__meta">2026 · SQL · Power BI</p>
           <h4 class="card__title">Olist E-Commerce Sales &amp; Delivery Analysis</h4>
-          <p class="card__text">Joined 7 tables (99K orders, 113K order lines) in SQL and fixed double counting; 10 queries with CTEs and window functions for revenue, AOV, delivery and repeat-purchase KPIs.</p>
-          <p class="card__insight">Late deliveries (7% of orders) drop average reviews from <b>4.3 to 2.3 stars</b>; 97% of customers buy only once; the top 10% of sellers earn 67% of revenue.</p>
+          <p class="card__text">How does delivery timing relate to customer reviews? I joined seven tables in SQLite, covering 99,000 orders and 113,000 order lines.</p>
+          <p class="card__insight">Late orders accounted for <b>7% of orders</b>. They averaged <b>2.3 stars</b>, compared with <b>4.3 stars</b> for on-time orders.</p>
           <ul class="tags tags--small"><li>SQLite</li><li>CTEs</li><li>Window functions</li><li>Power BI</li></ul>
-          <a class="card__link" data-repo="olist" href="#" target="_blank" rel="noopener" hidden>View on GitHub →</a>
+          <details>
+            <summary class="card__link" style="cursor: pointer">How I checked the order totals</summary>
+            <p class="card__text">One order can have several items. Counting every joined row as a sale would overstate the order count and distort average order value. I corrected that double counting and used ten SQL queries to examine revenue, delivery and repeat purchases.</p>
+            <p class="card__text">In the period covered, 97% of customers bought only once. The top 10% of sellers accounted for 67% of revenue.</p>
+          </details>
         </article>
         <article class="card glass tilt reveal">
           <p class="card__meta">2026 · SQL · Python · ML</p>
           <h4 class="card__title">InsightFlow — Customer &amp; Revenue Analytics</h4>
-          <p class="card__text">4-table SQL schema over 10,800+ synthetic orders; Python pipeline for cleaning, EDA and RFM + KMeans customer segmentation; Random Forest churn model.</p>
-          <p class="card__insight">Churn model: <b>73% recall, 0.74 ROC-AUC</b> on a time-based split. Fixing a data bug cut forecast MAPE from <b>35% to 12.6%</b>.</p>
+          <p class="card__text">I analysed over 10,800 synthetic orders to segment customers, flag churn risk and forecast revenue. The analysis uses a four-table SQL database and Python.</p>
+          <p class="card__insight">An incomplete month distorted the forecast. Correcting the input cut mean absolute percentage error from <b>35% to 12.6%</b>.</p>
           <ul class="tags tags--small"><li>SQL</li><li>Pandas</li><li>scikit-learn</li><li>Flask</li></ul>
-          <a class="card__link" data-repo="insightflow" href="#" target="_blank" rel="noopener" hidden>View on GitHub →</a>
+          <details>
+            <summary class="card__link" style="cursor: pointer">How I evaluated churn risk</summary>
+            <p class="card__text">I grouped customers with K-means using how recently they ordered, how often they bought and how much they spent. I then evaluated a random forest on a later time period to check how well it could identify customers who stopped buying.</p>
+            <p class="card__text">The model identified 73% of customers labelled as churned and scored 0.74 ROC-AUC on synthetic data. The source code is private.</p>
+          </details>
         </article>
         <article class="card glass tilt reveal">
           <p class="card__meta">2026 · GenAI · RAG</p>
           <h4 class="card__title">AI Travel Planner</h4>
-          <p class="card__text">A retrieval-augmented itinerary generator over a knowledge base of 10 destinations (160 FAISS-indexed chunks) with day-wise cost breakdowns.</p>
+          <p class="card__text">Enter a destination, budget and interests to get a daily itinerary with estimated costs. The app searches 160 passages across ten destinations and shows the passages used for the plan.</p>
           <ul class="tags tags--small"><li>Python</li><li>Streamlit</li><li>FAISS</li><li>LLM APIs</li></ul>
-          <a class="card__link" href="https://github.com/ragavan11/AI_Travel_Planner" target="_blank" rel="noopener">View on GitHub →</a>
+          <a class="card__link" data-repo="travel" target="_blank" rel="noopener" hidden>AI Travel Planner on GitHub →</a>
         </article>
         <article class="card glass tilt reveal">
-          <p class="card__meta">2025 · GenAI · NLP</p>
-          <h4 class="card__title">AI Interactive Chatbot</h4>
-          <p class="card__text">A conversational agent using LLM APIs that keeps multi-turn context, with sentiment analysis and intent classification to route each message.</p>
-          <ul class="tags tags--small"><li>Python</li><li>LLM APIs</li><li>NLP</li></ul>
-          <a class="card__link" href="https://github.com/ragavan11/Friendly_AI_Chatbot" target="_blank" rel="noopener">View on GitHub →</a>
+          <p class="card__meta">2026 · Python · NLP</p>
+          <h4 class="card__title">Friendly AI Chatbot</h4>
+          <p class="card__text">Ask “Explain SQL” and then “Give me an example.” The chatbot remembers the topic, estimates tone and intent, and teaches SQL, Excel, Python and interview skills offline. A model API is optional.</p>
+          <ul class="tags tags--small"><li>Python</li><li>Intent detection</li><li>Conversation history</li></ul>
+          <a class="card__link" data-repo="chatbot" target="_blank" rel="noopener" hidden>Friendly AI Chatbot on GitHub →</a>
         </article>
       </div>
     </section>
@@ -346,7 +354,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="js/config.js"></script>
+  <script src="js/config.js?v=projects-2"></script>
   <script src="js/main.js"></script>
   <script type="module" src="js/scene.js"></script>
 </body>

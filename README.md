@@ -1,6 +1,6 @@
 # Ragavan K — 3D Portfolio
 
-A one-page portfolio site with a live 3D "data city" background (an animated 3D bar chart with a trend line), built with plain HTML, CSS and [Three.js](https://threejs.org/). It needs no build step and is ready for GitHub Pages.
+A one-page portfolio site with a live 3D "data city" background (an animated 3D bar chart with a trend line), built with plain HTML, CSS and [Three.js](https://threejs.org/). It needs no build step and runs on [GitHub Pages](https://ragavan11.github.io/).
 
 ## What's on the page
 
@@ -9,12 +9,12 @@ A one-page portfolio site with a live 3D "data city" background (an animated 3D 
 | Hero | Name, rotating role titles, tagline, resume download, profile links, and the 3D scene |
 | Impact | Four real numbers: 15% conversion lift, 35% → 12.6% MAPE, 53,508 rows automated, 300/300 values verified |
 | About | Short summary and quick facts |
-| Projects | Featured: **Automated MIS Reporting Pack** and **Budget vs Actual (Power BI)**, each with a screenshot gallery and PDF; plus Olist, InsightFlow, AI Travel Planner and AI Chatbot |
+| Projects | Excel MIS and Power BI dashboards with galleries and PDF reports, Olist and InsightFlow case studies, AI Travel Planner and Friendly AI Chatbot |
 | Skills | A draggable 3D tag sphere, plus the same skills grouped by job type |
 | Journey | Certification, internship, B.E. and diploma |
 | Contact | Email (with copy button), LinkedIn, GitHub, resume |
 
-All content comes from Ragavan's resume, his Internshala profile and the two project folders. Nothing is invented.
+[Browse the projects](https://ragavan11.github.io/#projects). The Excel, Power BI, travel planner and chatbot cards link to public repositories. Olist has an on-page analysis, and InsightFlow has an evaluation summary with its source kept private.
 
 ## Files
 
@@ -41,7 +41,7 @@ Then open <http://localhost:5173>. Use `serve.py`, not `py -m http.server`, beca
 
 ## Common edits
 
-- **Add a project's GitHub link:** put the URL in `js/config.js` under `repos`. Links left as `null` stay hidden, so the site never shows a broken link.
+- Add a verified public repository URL under `repos` in `js/config.js`. Match its key to a hidden `data-repo` link in `index.html`. Links with no configured URL stay hidden. For a project without public code, use an expandable `details` block.
 - **Update the resume:** replace `assets/docs/Ragavan_K_Resume.pdf`, keeping the same file name.
 - **Add a new project:** copy one `<article class="card ...">` block in `index.html` and edit the text.
 
