@@ -14,6 +14,8 @@ A one-page portfolio site with a live 3D "data city" background (an animated 3D 
 | Journey | Certification, internship, B.E. and diploma |
 | Contact | Email (with copy button), LinkedIn, GitHub, resume |
 
+Additional examples include Fieldnote, Personal Job Agent and Workfield. Their public URLs are in the project cards in `index.html`.
+
 [Browse the projects](https://ragavan11.github.io/#projects). The Excel, Power BI, travel planner and chatbot cards link to public repositories. Olist has an on-page analysis, and InsightFlow has an evaluation summary with its source kept private.
 
 ## Files

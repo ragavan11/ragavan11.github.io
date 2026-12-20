@@ -112,7 +112,7 @@
       </div>
       <div class="about__grid">
         <div class="about__text glass reveal">
-          <p>I'm a <strong>Data Analyst</strong> with a B.E. in Computer Science (2025) and a 6-month analytics internship. I work across the full reporting chain: pulling and cleaning data in <strong>SQL and Python</strong>, checking it until the totals reconcile, and presenting it in <strong>Excel and Power BI</strong> so a manager can see at a glance what changed and why.</p>
+          <p>I'm a <strong>Data Analyst</strong> with a B.E. in Computer Science and a 6-month analytics internship. I work across the full reporting chain: pulling and cleaning data in <strong>SQL and Python</strong>, checking it until the totals reconcile, and presenting it in <strong>Excel and Power BI</strong> so a manager can see at a glance what changed and why.</p>
           <p>At my internship I analysed CTR, conversion and engagement across 5+ marketing channels — the insights informed a 15% lift in campaign conversion rates — and built weekly Excel dashboards tracking 10+ KPIs.</p>
           <p>I check the data behind unexpected results. In one forecast, I caught a partial month that looked like a sudden fall in sales. Correcting that input reduced the forecast error from 35% to 12.6%.</p>
         </div>
@@ -217,7 +217,7 @@
           <ul class="tags tags--small"><li>SQL</li><li>Pandas</li><li>scikit-learn</li><li>Flask</li></ul>
           <details>
             <summary class="card__link" style="cursor: pointer">How I evaluated churn risk</summary>
-            <p class="card__text">I grouped customers with K-means using how recently they ordered, how often they bought and how much they spent. I then evaluated a random forest on a later time period to check how well it could identify customers who stopped buying.</p>
+            <p class="card__text">I grouped customers with K-means using how recently they ordered, how often they bought and how much they spent. I used earlier purchases to predict who would place no order over the next 90 days. I split customers randomly, keeping the churn proportion similar in both groups, and evaluated the random forest on the 20% held out for testing.</p>
             <p class="card__text">The model identified 73% of customers labelled as churned and scored 0.74 ROC-AUC on synthetic data. The source code is private.</p>
           </details>
         </article>
@@ -234,6 +234,24 @@
           <p class="card__text">Ask “Explain SQL” and then “Give me an example.” The chatbot remembers the topic, estimates tone and intent, and teaches SQL, Excel, Python and interview skills offline. A model API is optional.</p>
           <ul class="tags tags--small"><li>Python</li><li>Intent detection</li><li>Conversation history</li></ul>
           <a class="card__link" data-repo="chatbot" target="_blank" rel="noopener" hidden>Friendly AI Chatbot on GitHub →</a>
+        </article>
+        <article class="card glass tilt reveal">
+          <p class="card__meta">Python · Data quality</p>
+          <h4 class="card__title">Fieldnote · CSV data quality</h4>
+          <p class="card__text">Check a CSV for missing values, duplicates and unusual amounts. The sample shows how one repeated sale changes the revenue total.</p>
+          <a class="card__link" href="https://github.com/ragavan11/Gen-AI" target="_blank" rel="noopener">View Fieldnote · CSV data quality on GitHub →</a>
+        </article>
+        <article class="card glass tilt reveal">
+          <p class="card__meta">FastAPI · Next.js · SQLite</p>
+          <h4 class="card__title">Personal Job Agent</h4>
+          <p class="card__text">Compare jobs from five sources and track applications. A weekly chart shows how many applications led to a response or an offer.</p>
+          <a class="card__link" href="https://github.com/ragavan11/AI-Job-Agent" target="_blank" rel="noopener">View Personal Job Agent on GitHub →</a>
+        </article>
+        <article class="card glass tilt reveal">
+          <p class="card__meta">PHP · MySQL · SQLite</p>
+          <h4 class="card__title">Workfield · Job Portal</h4>
+          <p class="card__text">Track a vacancy from posting to hiring. Job seekers follow application status and employers export a report for their own listings.</p>
+          <a class="card__link" href="https://github.com/ragavan11/job-portal" target="_blank" rel="noopener">View Workfield · Job Portal on GitHub →</a>
         </article>
       </div>
     </section>
@@ -301,7 +319,7 @@
         <li class="timeline__item reveal">
           <div class="timeline__dot"></div>
           <div class="timeline__card glass">
-            <p class="timeline__date">2022 – 2025</p>
+            <p class="timeline__date">Undergraduate degree</p>
             <h3>B.E. Computer Science &amp; Engineering</h3>
             <p class="timeline__org">Anna University Regional Campus, Coimbatore · CGPA 7.75 / 10</p>
           </div>
