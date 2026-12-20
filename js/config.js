@@ -1,13 +1,10 @@
-/*
- * EDIT THIS FILE to add links once the project repositories are on GitHub.
- * Any link left as null stays hidden on the site, so there are never broken links.
- */
+// Use verified public repositories here. Case studies without public code live in index.html.
 window.PORTFOLIO_CONFIG = {
   repos: {
     mis: "https://github.com/ragavan11/excel-mis-reporting-pack",
     bva: "https://github.com/ragavan11/budget-vs-actual-powerbi",
-    olist: null,       // e.g. "https://github.com/ragavan11/olist-sales-delivery-analysis"
-    insightflow: "https://github.com/ragavan11/AI-Powered-E-Commerce-Analytics-Platform"
+    travel: "https://github.com/ragavan11/AI_Travel_Planner",
+    chatbot: "https://github.com/ragavan11/Friendly_AI_Chatbot"
   },
 
   // Words cycled in the hero after "Data Analyst /"
